@@ -39,7 +39,7 @@ WSGI_APPLICATION = "config.wsgi.application"
 
 DATABASES = {
     'default': dj_database_url.parse(
-        'postgresql://selfrepaycredit_db_3p8k_user:PjmWP8nAnSpSIx3pswNn1HYpgGzL2ARH@dpg-dc9cmo1ksfps73dopif0-a/selfrepaycredit_db_3p8k',
+        'postgresql://fleet_management_db_ub4s_user:KUSUfOoF3BNyWo1Bku0gJpZIv2Ibb9OH@dpg-dca2e28m7kps739q4430-a/fleet_management_db_ub4s',
         conn_max_age=600,
         ssl_require=True
     )
