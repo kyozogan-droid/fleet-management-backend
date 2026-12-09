@@ -89,7 +89,7 @@ CSRF_TRUSTED_ORIGINS = CORS_ALLOWED_ORIGINS
 # Optional pattern for preview deployments, e.g. ^https://.*\.vercel\.app$
 if os.environ.get("CORS_ALLOWED_ORIGIN_REGEX"):
     CORS_ALLOWED_ORIGIN_REGEXES = [os.environ["CORS_ALLOWED_ORIGIN_REGEX"]]
-GOOGLE_CLIENT_ID = os.environ.get("GOOGLE_CLIENT_ID", "")
+GOOGLE_CLIENT_ID = '1052836489739-2u1svjm5rnqnu26tg3m3pj1ogjip5i4s.apps.googleusercontent.com'
 GOOGLE_AUTO_CREATE = os.environ.get("GOOGLE_AUTO_CREATE", "0") == "1"
 
 if os.environ.get("EMAIL_HOST"):
