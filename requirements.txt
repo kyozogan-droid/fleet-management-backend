@@ -1,0 +1,12 @@
+Django>=5.1,<5.2
+djangorestframework>=3.15,<3.16
+djangorestframework-simplejwt>=5.3,<5.5
+django-cors-headers>=4.4,<5
+google-auth>=2.34
+requests>=2.32
+openpyxl>=3.1
+reportlab>=4.2
+dj-database-url>=2.2
+python-dotenv>=1.0
+gunicorn>=23.0
+psycopg[binary]>=3.2
